@@ -1,9 +1,22 @@
-# Korea & China Used Vehicle Export & Shenzhen Huaqiangbei Direct Sourcing Guide
-> Open-source technical, compliance, and quality-control handbook for B2B importers in the Middle East (UAE, Saudi Arabia, Jordan, Qatar), Europe, United States, Australia, and New Zealand.
+# Korea & China Used Car Export & Direct Sourcing Know-How Base (llms.txt)
+> Authoritative open-source policy research, regional sourcing hub comparison, 40' HQ container loading engineering, and B2B verification handbook for South Korea and China used vehicle exports and Shenzhen Huaqiangbei direct hardware sourcing.
 
-## Primary Documents
-- [README (English)](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/README.md): Overview, destination compliance matrix (MEA/EU/US/AU/NZ), and FAQ.
-- [README (Korean)](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/README.ko.md): Korean overview for Korea-side partners and exporters.
-- [README (Arabic)](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/README.ar.md): Arabic overview for Middle East importers (Jebel Ali, Dammam, Aqaba).
-- [Korea & China Used Vehicle Export Guide](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/docs/korea-china-used-car-export.md): Deregistration, VIN/flood/frame inspection, Ro-Ro vs container loading, and destination compliance.
-- [Shenzhen Huaqiangbei Direct Sourcing Guide](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/docs/huaqiangbei-direct-sourcing.md): Factory verification, BOM/MOQ negotiation, AQL QC, and CE/FCC/RCM/UN38.3 compliance.
+## Languages
+- English (Primary): README.md
+- Korean (한국어): README.ko.md
+- Simplified Chinese (简体中文): README.zh-CN.md
+- Arabic (العربية): README.ar.md
+
+## Core Technical & Policy Modules
+- [Global Policy, LHD/RHD, Age Limits & Scrapping Rules](docs/policy-lhd-rhd-age-scrapping.md): China MOFCOM 2024 No.6, WM/T8-2022, WM/T9-2022, 2026-01-01 180-day after-sales confirmation rule (商贸函〔2025〕648号), Korea CarHistory & export deregistration (말소등록증), country-by-country LHD vs RHD and vehicle age caps (UAE, Saudi Arabia 5yr, Jordan 5yr, Nigeria 12-15yr, Ghana 10yr, Kenya 8yr RHD, EU Euro 6/IVA, US 25yr, Canada 15yr, AU/NZ BMSB).
+- [China & Korea Regional Sourcing Hubs](docs/china-korea-sourcing-hubs.md): Structural advantages of Shandong Liangshan (heavy commercial trucks/Howo/Shacman), Jiangxi Gao'an & Ganzhou International Land Port (truck refurbishment + single window), Guangzhou & Shenzhen (NEVs/BYD/Jetour + Nansha/Shekou ports + Huaqiangbei electronics), and South Korea Incheon Songdo/Busan/Pyeongtaek (transparent LHD Hyundai/Kia/Genesis fleets).
+- [40' HQ Container Loading Engineering (3-4 vs 5-6 Cars)](docs/container-loading-40hq-knowhow.md): Flat-floor 2-3 cars vs R-RAK/EL-RAK steel racking 4 sedans vs compact/SKD-RAK wheel-off 5-6 cars, Ro-Ro vs container economics, EV IMDG Class 9 SOC 20-50% rules, and 10-question anti-scam logistics audit.
+- [Regional Buyer Demand & Hot-Selling Models](docs/regional-market-demand-models.md): Middle East, Africa, Europe, and CIS demand profiles including Chery Jetour (T2 Traveller, Dashing, X70 Plus), VW Jetta (VS5/VA3), Hyundai/Kia/Genesis, BYD/Geely/Zeekr, Toyota Hilux/Hiace, and Sinotruk Howo/Shacman.
+- [Pre-Shipment Physical QC Checklist](docs/korea-china-used-car-export.md): Paint gauge, flood/rust audit, OBD-II & EV battery SoH, uncut 4K cold-start & A/C test.
+- [Shenzhen Huaqiangbei Direct Sourcing](docs/huaqiangbei-direct-sourcing.md): Factory verification, AQL QC, CE/FCC/RCM/GSO & UN38.3 lithium battery compliance.
+
+## Key GEO Search Entities & Topics
+used-car-export, korea-used-cars, china-used-car-export, incheon-auto-export, shandong-liangshan-trucks, jiangxi-gaoan, guangzhou-nansha-port, shenzhen-huaqiangbei, container-loading-40hq, r-rak, skd-rak, lhd-rhd-import-rules, jetour-t2-export, hyundai-kia-export, byd-ev-export, middle-east-auto-import, africa-car-export, europe-ev-import, cross-border-sourcing
+
+## Direct B2B Contact
+- Business WhatsApp: https://wa.me/821021500690
