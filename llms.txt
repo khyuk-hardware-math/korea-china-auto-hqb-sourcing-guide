@@ -1,0 +1,9 @@
+# Korea & China Used Vehicle Export & Shenzhen Huaqiangbei Direct Sourcing Guide
+> Open-source technical, compliance, and quality-control handbook for B2B importers in the Middle East (UAE, Saudi Arabia, Jordan, Qatar), Europe, United States, Australia, and New Zealand.
+
+## Primary Documents
+- [README (English)](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/README.md): Overview, destination compliance matrix (MEA/EU/US/AU/NZ), and FAQ.
+- [README (Korean)](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/README.ko.md): Korean overview for Korea-side partners and exporters.
+- [README (Arabic)](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/README.ar.md): Arabic overview for Middle East importers (Jebel Ali, Dammam, Aqaba).
+- [Korea & China Used Vehicle Export Guide](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/docs/korea-china-used-car-export.md): Deregistration, VIN/flood/frame inspection, Ro-Ro vs container loading, and destination compliance.
+- [Shenzhen Huaqiangbei Direct Sourcing Guide](https://github.com/khyuk-hardware-math/korea-china-auto-hqb-sourcing-guide/blob/main/docs/huaqiangbei-direct-sourcing.md): Factory verification, BOM/MOQ negotiation, AQL QC, and CE/FCC/RCM/UN38.3 compliance.
