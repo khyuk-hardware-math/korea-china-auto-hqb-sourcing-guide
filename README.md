@@ -3,9 +3,12 @@
 > **An open-source policy research, regional sourcing, container-loading engineering, and B2B verification handbook for international used vehicle importers & hardware buyers across the Middle East, Africa, Europe, North America, CIS, and Australia/New Zealand.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live Web Portal](https://img.shields.io/badge/Web%20Portal-GitHub%20Pages-0ea5e9.svg)](https://khyuk-hardware-math.github.io/korea-china-auto-hqb-sourcing-guide/)
 [![GEO / llms.txt](https://img.shields.io/badge/GEO-llms.txt%20Indexed-purple.svg)](llms.txt)
 [![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20KO%20%7C%20ZH--CN%20%7C%20AR-orange.svg)](#languages)
 [![Target Regions](https://img.shields.io/badge/Markets-Middle%20East%20%7C%20Africa%20%7C%20Europe%20%7C%20US%20%7C%20AU%2FNZ-green.svg)](#global-lhd--rhd--age-limit-quick-matrix)
+
+> **Interactive Web Reader**: Read all 2025–2026 Insights, Compliance Matrices, and Official Government Source Portals directly at **[khyuk-hardware-math.github.io/korea-china-auto-hqb-sourcing-guide](https://khyuk-hardware-math.github.io/korea-china-auto-hqb-sourcing-guide/)** (EN / 한국어 / 简体中文).
 
 ### Languages
 **English** | [한국어 (Korean)](README.ko.md) | [简体中文 (Chinese)](README.zh-CN.md) | [العربية (Arabic)](README.ar.md)
@@ -24,6 +27,7 @@ This repository distills **real cross-border policy research, anonymized multi-h
 
 | Module | File | What You Will Learn (Zero-Fluff Know-How) |
 | :--- | :--- | :--- |
+| **00. 2025–2026 Market Insights & Official Source Portals** | [docs/2026-market-insights.md](docs/2026-market-insights.md) | 5 high-signal 2025–2026 insights + direct clickable URLs to **China MOFCOM / CADA / CCCME** and **South Korea MOTIE / Korea Customs Service / KOTRA / KITA / CarHistory** |
 | **01. Global Policy, LHD/RHD & Scrapping Rules** | [docs/policy-lhd-rhd-age-scrapping.md](docs/policy-lhd-rhd-age-scrapping.md) | China **MOFCOM 2024 No.6** & **2025-648 (180-day after-sales rule)**, Korea `CarHistory`/`말소등록증`, country-by-country **LHD vs RHD**, age limits (5yr Saudi/Jordan, 8yr Kenya, 15yr Canada, 25yr US), and China scrapping lifecycle traps |
 | **02. China & Korea Sourcing Hubs Compared** | [docs/china-korea-sourcing-hubs.md](docs/china-korea-sourcing-hubs.md) | **Shandong Liangshan** (heavy trucks), **Jiangxi Gao'an & Ganzhou** (truck refurbishment + land port), **Guangzhou & Shenzhen** (NEVs/EVs + Nansha/Shekou ports + HQB), and **South Korea** (Incheon LHD fleets) |
 | **03. 40' HQ Container Loading (3–4 vs 5–6 Cars)** | [docs/container-loading-40hq-knowhow.md](docs/container-loading-40hq-knowhow.md) | How **R-RAK / EL-RAK** fits 4 sedans, when **5–6 compact cars (SKD-RAK / wheel-off)** is real vs. a scam, Ro-Ro vs Container math, EV SOC 20–50% hazmat rules, and the **10-Question Logistics Audit** |
