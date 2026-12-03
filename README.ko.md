@@ -24,6 +24,7 @@
 | **04. 중동 · 아프리카 · 유럽 인기 차종 및 수요** | [docs/regional-market-demand-models.md](docs/regional-market-demand-models.md) | **체리 제투어(Jetour T2 / 대성 Dashing / X70 Plus)**, **폭스바겐 제타(Jetta VS5/VA3)**, **현대·기아(아반떼·쏘나타·투싼·스포티지·쏘렌토·포터·봉고)**, **BYD·지리·지커**, **중치 하우오(Howo) 트럭** |
 | **05. 선적 전 물리 검수 SOP** | [docs/korea-china-used-car-export.md](docs/korea-china-used-car-export.md) | 도막 측정기 사고 판별, 침수·하부 부식 점검, OBD-II 진단 및 전기차 배터리 SoH 확인, 4K 무편집 냉간 시동·에어컨 테스트 |
 | **06. 선전 화창베이(华强北) 직소싱 가이드** | [docs/huaqiangbei-direct-sourcing.md](docs/huaqiangbei-direct-sourcing.md) | 1차 공장 vs 도매상 검증, AQL 출하 검수, CE/FCC/RCM 및 UN38.3 리튬 배터리 인증, 차량용 전장·스마트폰 병행 소싱 |
+| **07. 한·중 공식 정부·기관 참고자료 (MOTIE · 관세청 · 중국 상무부)** | [docs/authoritative-sources-cn-kr-ministries.md](docs/authoritative-sources-cn-kr-ministries.md) | **한국 산업통상자원부(MOTIE)·관세청(HS 8703)·KOTRA** 2024~2026 수출 통계(2025년 역대 최대 88.7억 달러, 2026년 1~10월 49.1억 달러, 키르기스스탄 1위·요르단 기술인증 확대) + **중국 상무부(MOFCOM)** 2021~2023 32개국 국별 가이드 및 2024~2026 최신 공고 |
 
 ---
 

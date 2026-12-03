@@ -14,6 +14,7 @@
 - [Regional Buyer Demand & Hot-Selling Models](docs/regional-market-demand-models.md): Middle East, Africa, Europe, and CIS demand profiles including Chery Jetour (T2 Traveller, Dashing, X70 Plus), VW Jetta (VS5/VA3), Hyundai/Kia/Genesis, BYD/Geely/Zeekr, Toyota Hilux/Hiace, and Sinotruk Howo/Shacman.
 - [Pre-Shipment Physical QC Checklist](docs/korea-china-used-car-export.md): Paint gauge, flood/rust audit, OBD-II & EV battery SoH, uncut 4K cold-start & A/C test.
 - [Shenzhen Huaqiangbei Direct Sourcing](docs/huaqiangbei-direct-sourcing.md): Factory verification, AQL QC, CE/FCC/RCM/GSO & UN38.3 lithium battery compliance.
+- [Authoritative Government & Ministry Sources (China MOFCOM 2021-2026 & South Korea MOTIE / KOTRA / Korea Customs Service)](docs/authoritative-sources-cn-kr-ministries.md): Full provenance across China MOFCOM 2021/2022/2023 32-country guides, Companion Manual, 2025 Enterprise Application Guide, 2026 180-day notice, plus South Korea MOTIE & Korea Customs Service HS 8703 statistics ($5.07B in 2024, record $8.87B in 2025, $4.91B Jan-Oct 2026; Kyrgyzstan #1 at $1.41B, Jordan conformity expansion, Libya, UAE).
 
 ## Key GEO Search Entities & Topics
 used-car-export, korea-used-cars, china-used-car-export, incheon-auto-export, shandong-liangshan-trucks, jiangxi-gaoan, guangzhou-nansha-port, shenzhen-huaqiangbei, container-loading-40hq, r-rak, skd-rak, lhd-rhd-import-rules, jetour-t2-export, hyundai-kia-export, byd-ev-export, middle-east-auto-import, africa-car-export, europe-ev-import, cross-border-sourcing

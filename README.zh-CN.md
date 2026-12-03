@@ -28,6 +28,7 @@
 | **04. 中东 / 非洲 / 欧洲选品与爆款图谱** | [docs/regional-market-demand-models.md](docs/regional-market-demand-models.md) | 深度解析 **奇瑞捷途（Jetour T2 旅行者 / 大圣 Dashing / X70 Plus）**、**大众捷达（Jetta VS5/VA3）**、**现代/起亚（伊兰特/索纳塔/途胜/狮铂拓界/Porter/Bongo）**、**比亚迪/吉利/极氪**、**重汽豪沃/陕汽德龙**的精准落点 |
 | **05. 装船前实车品控 SOP** | [docs/korea-china-used-car-export.md](docs/korea-china-used-car-export.md) | 漆膜仪全车点位、泡水/锈蚀排查、OBD-II 实时读码与电池健康度（SoH）、一镜到底 4K 冷启动与空调制冷实测 |
 | **06. 深圳华强北一手硬件与汽配协同** | [docs/huaqiangbei-direct-sourcing.md](docs/huaqiangbei-direct-sourcing.md) | 源头工厂 vs 炒货档口鉴别、AQL 抽检、CE/FCC/RCM 与 UN38.3 电池认证、车载 CarPlay/充电桩转换头/高品质翻新数码协同出货 |
+| **07. 中韩两国商务部与海关权威参考资料** | [docs/authoritative-sources-cn-kr-ministries.md](docs/authoritative-sources-cn-kr-ministries.md) | 完整集成 **中国商务部《中国二手车出口国别指南》（2021 / 2022 / 2023 年 32 国全集）**、《配套指导手册》、《企业版 2025 申办指南》、2024–2026 部委新规，以及 **韩国产业通商资源部（MOTIE）/ 韩国关税厅（HS 8703）/ KOTRA** 2024–2026 官方出口数据（2025 创纪录 88.7 亿美元、2026 前 10 月 49.1 亿美元及约旦技术认证预警） |
 
 ---
 

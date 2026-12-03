@@ -13,15 +13,16 @@ China transitioned from regional pilots to a nationwide licensing framework with
   - Enforced **"One Batch, One License" (一批一证)** export permit management.
   - Mandatory third-party pre-export quality inspection under national standards **`WM/T8-2022`** (passenger vehicles) and **`WM/T9-2022`** (commercial vehicles & trailers).
   - Strict export prohibition on vehicles approaching mandatory domestic scrapping thresholds (e.g., within 1 year of statutory scrapping limit), salvage/flood-totaled frames, tampered VINs, or unresolved mortgage/seizure liens.
-- **2025 Tightening Notice (`商贸函〔2025〕648号`, Effective 2026-01-01)**:
-  - **180-Day Anti-Zero-Mileage Arbitrage Rule**: Vehicles registered in China for **less than 180 days** require an official **After-Sales Maintenance Service Confirmation (*售后维修服务确认书*)** signed/stamped by the OEM or authorized network; otherwise, no export license is issued.
-  - **Dynamic Compliance Exit**: Exporters with repeated customs mismatches, odometer tampering, or destination-port rejections face license suspension.
+- **2025 Tightening Notice (`商贸函〔2025〕648号`, Effective 2026-01-01)** & **MOFCOM Enterprise Application Guide (2025 Revised Edition)**:
+  - **180-Day Anti-Zero-Mileage Arbitrage Rule**: Vehicles registered in China for **less than 180 days (≤180 days)** require an official **After-Sales Maintenance Service Confirmation (*售后维修服务确认书*)** signed/stamped by the OEM; otherwise, no export license is issued.
+  - **Exporter-Must-Apply (*谁出口谁申领*) & Credit Negative List**: Enforces strict VIN-to-license consistency, bans premature domestic deregistration without departure, and introduces dynamic enterprise credit evaluation and exit mechanisms.
   - **Tax & Customs Workflow**: Domestic transfer-for-export registration (*转让待出口*) -> Third-party inspection -> Export license -> Customs declaration -> Ocean/rail departure -> Final domestic deregistration & VAT export tax rebate filing (where eligible).
 
-### 1.2 South Korea Used-Vehicle Export Framework
+### 1.2 South Korea Used-Vehicle Export Framework (MOTIE / Korea Customs Service)
+- **Macro Benchmark**: Per **Korea MOTIE (산업통상자원부)** and **Korea Customs Service (관세청, HS 8703)** data, Korean used-car exports surged from **$5.07B (2024)** to a record **$8.87B (2025, +75.1% YoY)** before moderating to **$4.91B in Jan–Oct 2026** amid Middle East logistics risks and tightened regional conformity rules—shifting structurally toward **3–5 year low-mileage near-new vehicles (*준신차*)**.
 - **Official History & Inspection**: Pull **CarHistory** (Korea Insurance Development Institute) and the **Performance & Condition Inspection Record (*성능·상태점검기록부*)** before purchase to verify accident, flood, fire, rental/taxi usage, and mileage integrity.
 - **Export Deregistration (*수출말소등록증*)**: Complete export cancellation at the local vehicle registration office (typically Incheon Songdo / Pyeongtaek / Busan hubs) before customs clearance.
-- **Zero-Mileage vs True Used**: Korea's mature auction and dealer network (Incheon Songdo Export Complex) excels at 3–10 year old well-maintained LHD fleets with clean export cancellation paperwork.
+- **Full Ministry Sources**: See [docs/authoritative-sources-cn-kr-ministries.md](authoritative-sources-cn-kr-ministries.md) for the complete China MOFCOM (2021–2026) and Korea MOTIE/KOTRA/Customs reference stack.
 
 ---
 
@@ -33,7 +34,7 @@ China transitioned from regional pilots to a nationwide licensing framework with
 | :--- | :---: | :--- | :--- | :--- |
 | **UAE (Dubai / Jebel Ali)** | **LHD** (RHD for re-export/classic only) | **10 years** max for local road registration (older allowed in Free Zone for re-export) | GCC / GSO spec | Jebel Ali Free Zone (JAFZA) is the #1 re-export hub into Africa & Iraq; GCC-spec cooling/AC strongly preferred. |
 | **Saudi Arabia (KSA)** | **LHD** only | **5 years** max for passenger cars; **10 years** for heavy trucks; 30+ yrs classic | SASO / GSO + Fuel Economy Card | Strictest GCC age cap; salvaged, flooded, taxi, and police vehicles are strictly banned. |
-| **Jordan (Aqaba)** | **LHD** only | **5 years** max for passenger cars (strict model-year window) | Euro 4/5+ / EV incentives | Huge market for Korean hybrids/EVs & Chinese EVs via Zarqa Free Zone. |
+| **Jordan (Aqaba)** | **LHD** only | **5 years** max for passenger cars (strict model-year window) | Euro 4/5+ / Mandatory Technical Conformity | Huge market for Korean hybrids/EVs & Chinese EVs via Zarqa Free Zone. **2025–2026 Alert (MOTIE/KOTRA)**: Technical conformity certification expanded from EVs (2024) to **gasoline & hybrid passenger cars**! |
 | **Iraq** | **LHD** only | Typically **2–3 years** max for mainland registration (varies by Kurdistan vs Federal Iraq) | GCC / Euro spec | High demand for SUVs (**Jetour**, Kia, Hyundai, Toyota) via Umm Qasr & Aqaba transit. |
 | **Nigeria** | **LHD** only | **12–15 years** (commercial trucks often more flexible; tariffs scale with age) | SONCAP / local customs valuation | Massive West African LHD market (Lagos Apapa / Tin Can); strong demand for Korean sedans & Chinese heavy trucks. |
 | **Ghana** | **LHD** only | **10 years** penalty-free (older vehicles face heavy over-age graduated penalties; salvage ban enforced) | GSA standards | Tema Port; LHD Hyundai/Kia/Toyota & commercial dump trucks. |

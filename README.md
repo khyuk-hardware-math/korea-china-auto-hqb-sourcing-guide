@@ -30,7 +30,8 @@ This repository distills **real cross-border policy research, anonymized multi-h
 | **04. Middle East, Africa & Europe Demand & Models** | [docs/regional-market-demand-models.md](docs/regional-market-demand-models.md) | Exact regional hot sellers: **Chery Jetour (T2 / Dashing / X70 Plus)**, **VW Jetta (VS5/VA3)**, **Hyundai/Kia/Genesis**, **BYD/Geely/Zeekr**, **Toyota Hilux/Hiace**, and **Sinotruk Howo / Shacman** heavy trucks |
 | **05. Pre-Shipment Physical QC Checklist** | [docs/korea-china-used-car-export.md](docs/korea-china-used-car-export.md) | Paint-thickness gauge points, flood/rust audit, OBD-II live scan & EV battery SoH, uncut 4K cold-start & A/C video protocol |
 | **06. Shenzhen Huaqiangbei Direct Sourcing** | [docs/huaqiangbei-direct-sourcing.md](docs/huaqiangbei-direct-sourcing.md) | Factory vs. stall verification, AQL QC, CE/FCC/RCM & UN38.3 lithium battery compliance, automotive electronics & mobile hardware consolidation |
-| **07. Field Photo & Yard Proof Gallery** | [assets/photos/README.md](assets/photos/README.md) | Upcoming sanitized real-world photos of yard inspections, 40' HQ steel racking, paint-gauge checks, and export yard operations |
+| **07. Authoritative Ministry Sources (CN & KR)** | [docs/authoritative-sources-cn-kr-ministries.md](docs/authoritative-sources-cn-kr-ministries.md) | **China MOFCOM** *Used Vehicle Export Country Guides (2021 / 2022 / 2023 — 32 countries)*, Companion Manual, 2024–2026 Ministerial Notices + **South Korea MOTIE / KOTRA / Korea Customs Service (HS 8703)** 2024–2026 export statistics ($5.07B → $8.87B record → $4.91B 2026 YTD) |
+| **08. Field Photo & Yard Proof Gallery** | [assets/photos/README.md](assets/photos/README.md) | Upcoming sanitized real-world photos of yard inspections, 40' HQ steel racking, paint-gauge checks, and export yard operations |
 
 ---
 
